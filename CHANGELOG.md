@@ -5,6 +5,11 @@ on [Keep a CHANGELOG](http://keepachangelog.com/). This project adheres to
 
 ## [Unreleased]
 
+## [25.104.6] - 2026-12-14
+### Changed
+- Update the parent `maven-parent-pom` to 25.104.3, whose coveralls plugin now resolves its `jakarta.xml.bind-api`
+  dependency (2.3.3), and `maven-common-bom` to 25.104.6, which has the same parent
+
 ## [25.104.5] - 2026-11-30
 ### Security
 - Updated `maven-common-bom` to 25.104.5: guava 33.5.0-jre → 33.8.0-jre
